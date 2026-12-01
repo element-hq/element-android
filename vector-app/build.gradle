@@ -328,6 +328,8 @@ android {
             versionName "${versionMajor}.${versionMinor}.${versionPatch}${getFdroidVersionSuffix()}"
             buildConfigField "String", "SHORT_FLAVOR_DESCRIPTION", "\"F\""
             buildConfigField "String", "FLAVOR_DESCRIPTION", "\"FDroid\""
+            // Do not obfuscate the F-Droid build
+            proguardFile 'proguard-rules-fdroid.pro'
         }
 
     }
