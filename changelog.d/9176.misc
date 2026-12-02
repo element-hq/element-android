@@ -1,0 +1,1 @@
+Fix nightly build: use Python 3.12 and ubuntu-latest in CI.
