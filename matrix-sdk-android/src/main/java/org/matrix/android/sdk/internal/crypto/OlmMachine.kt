@@ -94,8 +94,24 @@ import org.matrix.rustcomponents.sdk.crypto.OlmMachine as InnerMachine
 import org.matrix.rustcomponents.sdk.crypto.ProgressListener as RustProgressListener
 
 class CryptoLogger : Logger {
-    override fun log(logLine: String) {
+    override fun logTrace(logLine: String) {
+        Timber.v(logLine.trimEnd())
+    }
+
+    override fun logDebug(logLine: String) {
         Timber.d(logLine.trimEnd())
+    }
+
+    override fun logInfo(logLine: String) {
+        Timber.i(logLine.trimEnd())
+    }
+
+    override fun logWarn(logLine: String) {
+        Timber.w(logLine.trimEnd())
+    }
+
+    override fun logError(logLine: String) {
+        Timber.e(logLine.trimEnd())
     }
 }
 

@@ -1,3 +1,13 @@
+Changes in Element v1.6.68 (2026-12-17)
+=======================================
+
+Other changes
+-------------
+ - Enable code obfuscation, as requested by Google Play. The R8 mapping file is now part of the release artifacts. ([#9175](https://github.com/element-hq/element-android/issues/9175))
+ - Fix nightly build: use Python 3.12 and ubuntu-latest in CI. ([#9176](https://github.com/element-hq/element-android/issues/9176))
+ - Bump Crypto SDK dependency to `v26.12.17`. ([#9180](https://github.com/element-hq/element-android/issues/9180))
+
+
 Changes in Element v1.6.66 (2026-09-25)
 =======================================
 
